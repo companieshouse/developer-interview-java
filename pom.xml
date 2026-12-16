@@ -10,8 +10,8 @@
 	<description>Starter application for interview at Companies House</description>
 	<properties>
 		<java.version>21</java.version>
-		<spring-boot.version>4.0.3</spring-boot.version>
-		<maven.compiler.plugin.version>3.14.0</maven.compiler.plugin.version>
+		<spring-boot.version>4.2.0</spring-boot.version>
+		<maven.compiler.plugin.version>3.16.0</maven.compiler.plugin.version>
 	</properties>
 
 	<dependencyManagement>
